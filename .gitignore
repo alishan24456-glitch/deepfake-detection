@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+output*.mp4
+output*_summary.txt
+output*_events.log
+*.task
